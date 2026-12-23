@@ -1,0 +1,11 @@
+/data/
+__pycache__/
+/build/
+/dist/
+/Guangchi.spec
+*.exe
+*.zip
+.env*
+*.dat
+*.pem
+/进度记录.md
